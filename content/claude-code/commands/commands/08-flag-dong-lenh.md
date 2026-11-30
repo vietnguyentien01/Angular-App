@@ -3,7 +3,10 @@ title: Flag dòng lệnh — giải thích từng flag của claude theo nhóm
 summary: "Mọi flag khi khởi động claude, nhóm theo mục đích: phiên và resume, model và effort, quyền và công cụ, system prompt, chế độ không tương tác và output, MCP/plugin/settings, phiên nền và worktree, debug, IDE/Chrome/cloud/Remote Control — mỗi flag có ví dụ."
 type: cheatsheet
 level: intermediate
-lastReviewed: 2026-11-11
+lastReviewed: 2026-11-30
+changelog:
+  - date: 2026-11-30
+    note: "Thêm lưu ý của v2.1.333: --allowedTools và --tools dừng khởi động với một số danh sách nhiều giá trị; đặt cả danh sách trong một giá trị, cách nhau bằng dấu phẩy."
 tags: [claude-code, cli, flags, reference]
 related: [claude-code/commands/commands/lenh-claude-tren-shell, claude-code/deep-dive/automation/headless-va-ci]
 ---
@@ -51,6 +54,8 @@ related: [claude-code/commands/commands/lenh-claude-tren-shell, claude-code/deep
 | `--restricted` | Chế độ hạn chế cho môi trường dùng chung (gỡ công cụ chạy lệnh/code và WebFetch, không đọc settings của máy) | `claude --restricted` |
 | `--add-dir` | Cho phép đọc/sửa thêm thư mục | `claude --add-dir ../shared-lib` |
 | `--disable-slash-commands` | Tắt mọi skill và command | — |
+
+> **Từ v2.1.333 (30/11/2026):** với một số danh sách nhiều giá trị, `--allowedTools` và `--tools` dừng ngay lúc khởi động thay vì chạy tiếp. Luôn đặt cả danh sách trong **một** giá trị, cách nhau bằng dấu phẩy: `--allowedTools "Read,Edit,Write"`. Script CI cũ có dạng `--allowedTools Read Edit` nên sửa trước khi nâng phiên bản.
 
 ## System prompt
 
