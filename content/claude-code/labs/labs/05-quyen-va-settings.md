@@ -3,10 +3,12 @@ title: "Lab 05 — Quyền và settings: allowlist cho lệnh kiểm tra, chặn
 summary: "Tạo .env giả trong cc-lab, viết .claude/settings.json với allow/ask/deny, chứng minh deny chặn được còn lời dặn trong CLAUDE.md thì không, dùng /permissions để đọc rule và nguồn, rồi chạy cùng một task ở Manual, acceptEdits, plan và auto để cảm nhận khác biệt."
 type: lesson
 level: intermediate
-lastReviewed: 2026-11-19
+lastReviewed: 2026-12-10
 tags: [claude-code, lab, permissions, settings]
 related: [claude-code/consolidate/guardrails/settings-va-permission-rule, claude-code/review/guardrails/che-do-quyen]
 changelog:
+  - date: 2026-12-10
+    note: "Theo v2.1.340: acceptEdits hỏi trước mỗi lệnh mv; bỏ mv khỏi danh sách lệnh tự duyệt."
   - date: 2026-11-19
     note: "Viết lại câu hỏi trắc nghiệm cho đủ dữ kiện khi xem riêng ở trang Luyện tập (kèm code/dữ liệu cần thiết, bỏ tham chiếu kiểu ở trên, Bước N)."
 ---
@@ -138,7 +140,7 @@ Muốn chia sẻ cho team thì chủ động chuyển sang `.claude/settings.jso
 
 :::quiz Ở acceptEdits mode, Claude muốn chạy `npm test`. Điều gì xảy ra (không có allow rule)?
 - [ ] Chạy luôn
-- [x] Vẫn hỏi bạn — acceptEdits chỉ tự duyệt sửa file và lệnh filesystem thông dụng (`mkdir`, `mv`, `cp`…)
+- [x] Vẫn hỏi bạn — acceptEdits chỉ tự duyệt sửa file và lệnh filesystem thông dụng (`mkdir`, `cp`…; từ v2.1.340 `mv` cũng phải hỏi)
 - [ ] Bị từ chối
 - [ ] Chuyển sang auto mode
 

@@ -3,10 +3,12 @@ title: Sandbox, prompt injection và làm việc với nội dung không tin c�
 summary: Bash sandbox là ranh giới do hệ điều hành thực thi quanh lệnh shell — giới hạn ghi file, chặn mạng trừ domain cho phép, bảo vệ credential. Bài này giải thích sandbox chặn gì và không chặn gì, hai chế độ của nó, cách cấu hình cho dự án Angular, và các lớp phòng thủ trước prompt injection.
 type: lesson
 level: advanced
-lastReviewed: 2026-11-14
+lastReviewed: 2026-12-10
 tags: [claude-code, sandbox, security, prompt-injection]
 related: [claude-code/consolidate/guardrails/hook-permission-sandbox, claude-code/deep-dive/automation/bao-mat-va-quy-dinh-team]
 changelog:
+  - date: 2026-12-10
+    note: "Thêm thay đổi của v2.1.345: trong auto mode, sandbox.autoAllowBashIfSandboxed không còn tự duyệt lệnh Bash chạy trong sandbox."
   - date: 2026-11-14
     note: "Mặc định của sandbox đổi sang regular permissions (sandbox.autoAllowBashIfSandboxed mặc định false); thêm key này vào cấu hình mẫu."
 ---
@@ -34,7 +36,7 @@ Không có danh sách credential chặn sẵn — chỉ file và biến bạn li
 ## Hai chế độ
 
 - **Regular permissions** (**mặc định**): cùng ranh giới, nhưng lệnh vẫn đi qua luồng hỏi quyền như thường. Allow rule và permission mode của bạn quyết định có hỏi hay không.
-- **Auto-allow**: lệnh chạy được trong sandbox thì **tự duyệt**, không hỏi. Bật bằng `"sandbox": { "autoAllowBashIfSandboxed": true }` hoặc tab **Mode** của `/sandbox`. Vẫn áp dụng: deny rule Bash, `rm` vào đường dẫn quan trọng, rule `ask` có nội dung như `Bash(git push *)`.
+- **Auto-allow**: lệnh chạy được trong sandbox thì **tự duyệt**, không hỏi. Bật bằng `"sandbox": { "autoAllowBashIfSandboxed": true }` hoặc tab **Mode** của `/sandbox`. Vẫn áp dụng: deny rule Bash, `rm` vào đường dẫn quan trọng, rule `ask` có nội dung như `Bash(git push *)`. Từ v2.1.345 (10/12/2026), key này **không** tự duyệt lệnh trong **auto mode** nữa: ở auto mode, lệnh trong sandbox vẫn qua classifier như mọi lệnh khác.
 
 :::version v2.1.324 Mặc định đã đổi
 Trước v2.1.324, `sandbox.autoAllowBashIfSandboxed` mặc định là `true`: cứ bật sandbox là lệnh chạy trong sandbox được tự duyệt. Changelog ghi thay đổi này ở bản 2.1.325 (13/11/2026). Giờ mặc định là `false`. Muốn giữ cách cũ thì đặt key này thành `true`. Với managed settings, đặt nó trong nguồn managed có thứ hạng cao nhất.

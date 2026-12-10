@@ -3,9 +3,12 @@ title: Chạy Claude Code trong mạng doanh nghiệp và dev container — prox
 summary: "Khi cài Claude Code ở công ty bị chặn mạng: cấu hình HTTPS_PROXY/NO_PROXY, tin chứng chỉ CA nội bộ bằng NODE_EXTRA_CA_CERTS, mTLS, các host cần mở trên firewall, kiểm tra bằng --debug; rồi chạy Claude Code trong dev container để lệnh không đụng máy thật — giữ đăng nhập qua rebuild và giới hạn mạng."
 type: lesson
 level: intermediate
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-10
 tags: [claude-code, proxy, enterprise, network, devcontainer]
 related: [claude-code/consolidate/getting-started/khi-gap-su-co, claude-code/deep-dive/guardrails/sandbox-va-prompt-injection]
+changelog:
+  - date: 2026-12-10
+    note: "Đổi /release-notes thành /changelog theo v2.1.345 (tên cũ vẫn dùng được)."
 ---
 
 ## Tóm tắt nhanh
@@ -70,7 +73,7 @@ Phiên nền, extension IDE, desktop app không phải lúc nào cũng thừa h�
 | `sso.claude.com` | Đăng nhập SSO của tổ chức |
 | `downloads.claude.ai` | Cài đặt, tự cập nhật, tải plugin |
 | `registry.npmjs.org` | Plugin dạng npm, MCP server chạy bằng `npx` |
-| `github.com`, `raw.githubusercontent.com` | Marketplace plugin, `/release-notes` |
+| `github.com`, `raw.githubusercontent.com` | Marketplace plugin, `/changelog` |
 | `mcp-proxy.anthropic.com` | Connector MCP từ claude.ai |
 | `bridge.claudeusercontent.com` | Claude in Chrome |
 

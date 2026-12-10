@@ -3,9 +3,12 @@ title: Cài đặt, đăng nhập, cập nhật và kiểm tra Claude Code
 summary: Yêu cầu hệ thống, lệnh cài cho macOS/Linux/WSL/Windows, đăng nhập bằng gói Claude hay Console, cơ chế tự cập nhật theo từng cách cài, và hai lệnh chẩn đoán claude doctor và /doctor.
 type: lesson
 level: core
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-10
 tags: [claude-code, beginner, install, login, update]
 related: [claude-code/review/getting-started/phien-dau-tien, claude-code/consolidate/getting-started/khi-gap-su-co]
+changelog:
+  - date: 2026-12-10
+    note: "Đổi /release-notes thành /changelog theo v2.1.345 (tên cũ vẫn dùng được)."
 ---
 
 ## Tóm tắt nhanh
@@ -75,7 +78,7 @@ Nếu shell có sẵn `ANTHROPIC_API_KEY` (vd do một dự án khác đặt), h
 
 - Native: tự cập nhật nền; khi bản mới cài xong, footer có thể gợi ý `/restart` để áp dụng ngay.
 - Cập nhật thủ công: `claude update`.
-- Xem có gì mới: `/release-notes`.
+- Xem có gì mới: `/changelog` (tên cũ `/release-notes`).
 
 ## Kiểm tra sức khoẻ cài đặt
 
@@ -108,7 +111,7 @@ Chạy `/status` để xem phiên đang xác thực bằng tài khoản nào. Nh
 :::
 
 :::exercise Checklist cài đặt đầy đủ
-Làm và đánh dấu: (1) cài native; (2) mở terminal mới, `claude --version`; (3) `claude doctor`; (4) `claude` trong một thư mục dự án, đăng nhập; (5) `/status` — ghi lại tài khoản và model; (6) `echo $ANTHROPIC_API_KEY` để chắc không có key "lạc" trong shell; (7) `claude auth status --text`; (8) `/release-notes` xem bản bạn đang dùng có gì mới.
+Làm và đánh dấu: (1) cài native; (2) mở terminal mới, `claude --version`; (3) `claude doctor`; (4) `claude` trong một thư mục dự án, đăng nhập; (5) `/status` — ghi lại tài khoản và model; (6) `echo $ANTHROPIC_API_KEY` để chắc không có key "lạc" trong shell; (7) `claude auth status --text`; (8) `/changelog` xem bản bạn đang dùng có gì mới.
 ???
 Kết quả mong đợi: `--version` in số phiên bản kèm "(Claude Code)"; `claude doctor` không báo lỗi settings; `/status` hiện đúng tài khoản gói Claude của bạn. Nếu bước (6) in ra một key mà bạn không định dùng, gỡ nó khỏi file profile shell (`~/.zshrc`, `~/.bashrc`) để usage không bị tính nhầm vào API. Cài bằng Homebrew/WinGet thì thêm lịch nhắc tự cập nhật hằng tuần.
 :::

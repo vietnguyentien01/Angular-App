@@ -3,9 +3,12 @@ title: Slash command cần biết — nhóm theo việc bạn muốn làm
 summary: Gõ / để thấy mọi lệnh, skill và lệnh từ plugin/MCP. Bảng này chọn ra những lệnh người mới cần trước, nhóm theo mục đích — phiên, context và chi phí, cấu hình, quy trình code, trợ giúp — kèm lệnh đã bị gỡ để tránh làm theo hướng dẫn cũ.
 type: cheatsheet
 level: core
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-10
 tags: [claude-code, beginner, slash-commands]
 related: [claude-code/review/interface/phim-tat-va-cu-phap, claude-code/consolidate/sessions/context-window-va-checkpoint]
+changelog:
+  - date: 2026-12-10
+    note: "Đổi /release-notes thành /changelog theo v2.1.345 (tên cũ vẫn dùng được)."
 ---
 
 ## Tóm tắt nhanh
@@ -79,13 +82,13 @@ Gõ `/` rồi vài chữ để lọc. Menu gồm **lệnh có sẵn**, **skill**
 | `/doctor` | Kiểm tra cài đặt/cấu hình và sửa giúp; `/doctor prompt-audit` soát file hướng dẫn lỗi thời/mâu thuẫn |
 | `/status` | Phiên bản, model, tài khoản, nguồn settings |
 | `/debug` | Bật debug log để tìm nguyên nhân sự cố |
-| `/release-notes` | Xem changelog |
+| `/changelog` | Xem changelog (tên cũ `/release-notes` vẫn dùng được) |
 | `/powerup` | Bài học tương tác ngắn về tính năng |
 | `/feedback` (hoặc `/bug`) | Gửi phản hồi/báo lỗi (có bước xác nhận trước khi gửi) |
 | `/login`, `/logout` | Đăng nhập/đăng xuất |
 
 :::warning Lệnh đã bị gỡ — đừng làm theo hướng dẫn cũ
-`/vim` (đã gỡ, dùng `/config` → Editor mode), `/pr-comments` (đã gỡ, hỏi Claude trực tiếp), `/ultraplan` (đã gỡ, dùng plan mode). Khi một blog cũ nhắc lệnh lạ, gõ `/` để kiểm tra, hoặc xem `/release-notes`.
+`/vim` (đã gỡ, dùng `/config` → Editor mode), `/pr-comments` (đã gỡ, hỏi Claude trực tiếp), `/ultraplan` (đã gỡ, dùng plan mode). Khi một blog cũ nhắc lệnh lạ, gõ `/` để kiểm tra, hoặc xem `/changelog`.
 :::
 
 :::quiz Bạn vừa xong task A và sắp làm task B không liên quan. Lệnh nào?

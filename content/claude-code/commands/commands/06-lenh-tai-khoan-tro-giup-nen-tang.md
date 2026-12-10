@@ -3,9 +3,12 @@ title: Lệnh tài khoản, trợ giúp và nền tảng — /help, /doctor, /st
 summary: "Giải thích các lệnh đăng nhập, chẩn đoán, báo lỗi, cập nhật, chuyển phiên sang desktop/điện thoại/cloud, cấu hình nhà cung cấp cloud, các lệnh vui, và danh sách lệnh đã bị gỡ để không làm theo hướng dẫn cũ."
 type: cheatsheet
 level: core
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-10
 tags: [claude-code, commands, account, troubleshooting, reference]
 related: [claude-code/consolidate/getting-started/khi-gap-su-co, claude-code/consolidate/getting-started/chon-noi-lam-viec]
+changelog:
+  - date: 2026-12-10
+    note: "Đổi /release-notes thành /changelog theo v2.1.345 (tên cũ vẫn dùng được)."
 ---
 
 ## Trợ giúp và chẩn đoán
@@ -30,8 +33,9 @@ Mở Settings ở tab Status: phiên bản, model, tài khoản, kết nối, **
 
 ### `/powerup` — học tính năng qua bài tương tác ngắn có hoạt ảnh
 
-### `/release-notes` — xem changelog
+### `/changelog` — xem changelog
 
+Tên cũ `/release-notes` (đổi tên ở v2.1.345, 10/12/2026), vẫn dùng được. 
 Chọn phiên bản để xem ghi chú; nội dung hiện trong transcript nhưng **không** đưa vào hội thoại Claude thấy.
 
 ### `/heapdump` — chẩn đoán dùng nhiều RAM (lệnh ẩn)

@@ -3,9 +3,12 @@ title: Permission mode — Claude được làm gì mà không hỏi bạn?
 summary: Sáu chế độ Manual, acceptEdits, plan, auto, dontAsk, bypassPermissions; cách đổi bằng Shift+Tab; ý nghĩa từng lựa chọn trong hộp thoại xin quyền; auto mode chặn gì theo mặc định; và những hành động không chế độ nào tự duyệt.
 type: lesson
 level: core
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-10
 tags: [claude-code, beginner, permissions, plan-mode, auto-mode]
 related: [claude-code/consolidate/guardrails/settings-va-permission-rule, claude-code/consolidate/guardrails/hook-permission-sandbox]
+changelog:
+  - date: 2026-12-10
+    note: "Theo v2.1.340: acceptEdits hỏi trước mỗi lệnh mv; bỏ mv khỏi danh sách lệnh tự duyệt."
 ---
 
 ## Tóm tắt nhanh
@@ -19,7 +22,7 @@ related: [claude-code/consolidate/guardrails/settings-va-permission-rule, claude
 | Chế độ | Chạy không cần hỏi | Hợp với |
 |---|---|---|
 | `default` (hiển thị là **Manual**) | Chỉ đọc | Tự duyệt từng hành động, việc nhạy cảm, code lạ |
-| `acceptEdits` | Đọc, sửa file, lệnh filesystem thông dụng (`mkdir`, `touch`, `mv`, `cp`…) | Lặp nhanh trên code bạn đang review |
+| `acceptEdits` | Đọc, sửa file, lệnh filesystem thông dụng (`mkdir`, `touch`, `cp`…); từ v2.1.340 `mv` luôn hỏi | Lặp nhanh trên code bạn đang review |
 | `plan` | Đọc (+ lệnh được classifier duyệt nếu có auto mode) — **không sửa source** | Khám phá codebase, lên kế hoạch trước khi sửa |
 | `auto` | Mọi thứ, có **classifier** kiểm tra an toàn ở nền | Task dài, giảm "mỏi tay bấm Yes" |
 | `dontAsk` | Chỉ file đọc trong thư mục làm việc và công cụ đã được allow; mọi thứ khác **bị từ chối** | Script/CI với allowlist chính xác |
