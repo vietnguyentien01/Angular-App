@@ -52,6 +52,8 @@ Advisory đưa ra cách tạm thời nếu chưa nâng được:
 
 Các bản sửa SSR này không gắn GHSA hay CVE. Trang advisory của angular-cli không có advisory mới từ 01/12.
 
+> **Cập nhật 2026-12-12:** ngày 2026-12-11, Angular công bố advisory **GHSA-6f35-j6gv-mcmq** cho bản siết proxy và host header ở `@angular/ssr` 22.3.1 / 21.2.33 (xem bản tin 2026-12-12).
+
 ## Vì sao quan trọng
 
 - Ai đã nâng lên 22.3.1, 21.2.26 hoặc 20.3.35 theo advisory tháng 11 và nghĩ là xong thì **vẫn còn bị ảnh hưởng**. Phải lên đúng bản trong bảng trên.
