@@ -3,9 +3,12 @@ title: Biến môi trường quan trọng — xác thực, model, giới hạn, 
 summary: "Tài liệu chính thức có gần 400 biến môi trường; bài này chọn các biến dev và team hay cần nhất, nhóm theo mục đích, kèm ví dụ, cách đặt trong khối env của settings, thứ tự ưu tiên với settings, và những biến bị bỏ qua khi đặt trong settings của repo."
 type: cheatsheet
 level: intermediate
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-16
 tags: [claude-code, env-vars, configuration, reference]
 related: [claude-code/commands/commands/flag-dong-lenh, claude-code/consolidate/getting-started/mang-doanh-nghiep-va-dev-container]
+changelog:
+  - date: 2026-12-16
+    note: "Thêm thay đổi của v2.1.347: đặt CLAUDE_CONFIG_DIR thì hướng dẫn trong ~/.claude không còn được nạp; thêm @~/.claude/CLAUDE.md để giữ."
 ---
 
 ## Đặt biến ở đâu?
@@ -43,6 +46,8 @@ Giá trị trong khối `env` của settings **ghi đè** biến cùng tên đã
 CLAUDE_CONFIG_DIR=~/.claude-congty claude      # tài khoản công ty
 claude                                          # tài khoản cá nhân
 ```
+
+> **Từ v2.1.347 (14/12/2026):** khi đặt `CLAUDE_CONFIG_DIR`, hướng dẫn trong `~/.claude` (vd `~/.claude/CLAUDE.md`) **không còn được nạp**. Muốn giữ, thêm dòng import `@~/.claude/CLAUDE.md` theo hướng dẫn trong changelog.
 
 ## Model và suy luận
 

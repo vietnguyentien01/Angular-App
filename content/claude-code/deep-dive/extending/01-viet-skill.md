@@ -3,9 +3,12 @@ title: Viết skill — SKILL.md, frontmatter, đối số, context động, fil
 summary: "Skill là quy trình hoặc kiến thức đóng gói, chỉ nạp khi được gọi hay khi liên quan. Tạo skill đầu tiên, chọn nơi lưu, frontmatter quan trọng, đối số và context động bằng lệnh shell, file hỗ trợ, context: fork — kèm skill mẫu cho dự án Angular."
 type: lesson
 level: advanced
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-16
 tags: [claude-code, skills, extending]
 related: [claude-code/deep-dive/guardrails/mo-rong-claude-code, claude-code/deep-dive/extending/subagent]
+changelog:
+  - date: 2026-12-16
+    note: "Thêm thay đổi của v2.1.347: $N chỉ còn một chữ số; $N đứng sau một hoặc hai chữ in hoa (vd ID$1) được giữ nguyên, dùng $ARGUMENTS[N]."
 ---
 
 ## Tóm tắt nhanh
@@ -78,6 +81,8 @@ Dòng `` !`git diff HEAD` `` là **dynamic context injection**: Claude Code ch�
 | `$ten` | Đối số có tên khai báo trong `arguments` |
 | `${CLAUDE_SKILL_DIR}` | Thư mục chứa `SKILL.md` — dùng để gọi script đi kèm |
 | `${CLAUDE_PROJECT_DIR}` | Gốc dự án |
+
+> **Từ v2.1.347 (14/12/2026):** `$N` chỉ nhận **một** chữ số (`$0`…`$9`). `$N` viết ngay sau một hoặc hai chữ in hoa, như `ID$1`, được giữ nguyên chữ chứ không thay bằng đối số. Khi cần chắc chắn, dùng `$ARGUMENTS[1]`.
 
 ## Skill mẫu cho dự án Angular
 
