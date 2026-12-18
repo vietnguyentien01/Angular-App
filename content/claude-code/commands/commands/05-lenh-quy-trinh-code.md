@@ -3,7 +3,10 @@ title: Lệnh cho quy trình code — /plan, /diff, /code-review, /security-revi
 summary: "Giải thích từng lệnh dùng khi làm và giao code: lên kế hoạch, xem diff, review bug và bảo mật, dọn code, chạy app thật để xác minh, thay đổi lớn song song, tự sửa PR, GitHub/Slack, scheduled task, nghiên cứu sâu, debug — và các skill có sẵn khác."
 type: cheatsheet
 level: intermediate
-lastReviewed: 2026-11-11
+lastReviewed: 2026-12-18
+changelog:
+  - date: 2026-12-18
+    note: "Theo v2.1.349: gỡ /design-login, /design consent, /design revoke; /design-sync chỉ publish vào artifact Design System."
 tags: [claude-code, commands, workflow, code-review, reference]
 related: [claude-code/consolidate/workflows/git-va-pull-request, claude-code/commands/commands/lenh-cau-hinh]
 ---
@@ -126,7 +129,7 @@ Alias `/routines`. Tạo, sửa, liệt kê, chạy scheduled task bằng hội 
 | `/claude-api [...]` | Nạp tài liệu Claude API / Managed Agents theo ngôn ngữ dự án (tự kích hoạt khi code import SDK của Anthropic) |
 | `/dataviz [request]` | Hướng dẫn thiết kế biểu đồ, dashboard: chọn dạng biểu đồ, màu theo vai trò, kiểm tra màu cho người mù màu |
 | `/design [brief]` | Phác mockup UI, flow màn hình thành artifact Claude Design (khi tài khoản hỗ trợ) |
-| `/design-sync`, `/design-login`, `/design consent` | Đồng bộ design system React lên Claude Design và cấp quyền |
+| `/design-sync` | Đồng bộ design system React lên Claude Design; từ v2.1.349 chỉ publish vào artifact Design System. `/design-login`, `/design consent`, `/design revoke` đã bị gỡ |
 | `/slides [brief]` | Tạo bài trình chiếu dạng artifact |
 | `/artifacts` | Liệt kê artifact của bạn, gắn vào phiên, mở hoặc copy link |
 | `/artifact-capabilities` | Nạp tài liệu về các khả năng runtime một artifact dùng được (gọi connector, cho tải file…) — Claude thường tự nạp |
